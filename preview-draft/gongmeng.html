@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>共梦AI，创想未来 · LING YUEQUN</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/lightbox.css">
+<style>
+  .gm-hero { max-width: 1000px; margin: 0 auto; padding: 40px 24px 4px; }
+  .gm-hero .k { font-family: var(--mono); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--faint); }
+  .gm-hero h1 { font-family: var(--sans); font-weight: 700; font-size: clamp(26px, 5vw, 44px); margin: 10px 0 8px; color: var(--ink); line-height: 1.15; }
+  .gm-hero .sub { font-size: 15px; color: var(--muted); margin-bottom: 14px; }
+  .gm-hero .intro { font-size: 15px; color: #2a2a2a; line-height: 1.7; }
+  /* 英文翻译：位于对应中文下方，左对齐 */
+  .gm-hero .h1-en { font-family: var(--sans); font-weight: 500; font-size: clamp(15px, 2.4vw, 20px); margin: 0 0 8px; color: var(--muted); line-height: 1.3; text-align: left; }
+  .gm-hero .sub-en { font-family: var(--mono); font-size: 12px; color: var(--faint); letter-spacing: .5px; margin-bottom: 14px; text-align: left; }
+  .gm-hero .intro-en { font-family: var(--sans); font-size: 13px; color: var(--muted); line-height: 1.7; margin-top: 6px; text-align: left; }
+  .masonry-wrap { max-width: 1000px; margin: 28px auto 90px; padding: 0 24px; }
+  .masonry-hero { margin: 0 0 22px; }
+  .masonry-hero { width: calc(100% - 70px); margin-left: auto; margin-right: auto; }
+  .masonry-hero img { width: 100%; height: auto; display: block; border-radius: 6px; background: var(--bg-soft); box-shadow: 0 2px 12px rgba(44,44,42,.08); }
+  .masonry-hero figcaption { font-family: var(--mono); font-size: 11px; color: var(--faint); margin-top: 7px; letter-spacing: 1px; }
+  .masonry { display: flex; gap: 22px; align-items: flex-start; width: calc(100% - 70px); margin-left: auto; margin-right: auto; }
+  .masonry-col { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+  .masonry figure { margin: 0; }
+  .masonry img { width: 100%; height: auto; display: block; border-radius: 6px; background: var(--bg-soft); box-shadow: 0 2px 12px rgba(44,44,42,.08); }
+  .masonry figcaption { font-family: var(--mono); font-size: 11px; color: var(--faint); margin-top: 7px; letter-spacing: 1px; }
+  .masonry figcaption span, .masonry-hero figcaption span { font: inherit; color: inherit; }
+  .gm-feature-text { margin: 0 0 28px; font-size: 15px; color: #2a2a2a; line-height: 1.7; }
+  .gm-feature-text strong { font-weight: 600; color: var(--ink); }
+  .gm-feature-text .members { margin-top: 4px; }
+  .gm-feature-text .english { margin-top: 8px; font-size: 13px; color: var(--muted); line-height: 1.7; }
+  .gm-link { display: inline-block; margin-top: 4px; color: var(--accent); border-bottom: 1px solid var(--accent); word-break: break-all; }
+  .gm-related-link { width: calc(100% - 70px); margin: 0 auto 12px; }
+</style>
+</head>
+<body data-butterflies="0" data-click-burst="1">
+<canvas id="fx"></canvas>
+
+<header class="nav">
+  <a class="brand" href="index.html"><b>LING YUEQUN</b></a>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="connect.html">Connect</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="page">
+  <div class="detail-wrap">
+    <a class="back" href="about.html" aria-label="返回 About" title="返回 About">←</a>
+
+    <div class="gm-hero">
+      <div class="k">Research / 02</div>
+      <h1>共梦AI，创想未来</h1>
+      <div class="h1-en">AI Dreaming Together</div>
+      <div class="sub">2026南方科技大学 × 都灵理工大学暑期学校 · 参与式AI与思辨设计</div>
+      <div class="sub-en">SUSTech × Polito Summer School</div>
+      <p class="intro">围绕参与式AI与思辨设计，通过专题讲座与实践工作坊探索人与AI关系的未来可能性。基于小组主题构建交互概念，使用 Raspberry Pi 与 AI 工具开发 “Dear Me” 交互原型，实现用户与过去/未来自我的跨时间对话，并于暑期学校成果展中展示。</p>
+      <p class="intro-en">Centered on participatory AI and speculative design, this project explored the future possibilities of human–AI relationships through lectures and hands-on workshops. Working from group-assigned themes, we built interaction concepts and used a Raspberry Pi with AI tools to develop the “Dear Me” interactive prototype, enabling users to have cross-temporal conversations with their past and future selves. The prototype was exhibited at the summer school showcase.</p>
+    </div>
+
+    <div class="masonry-wrap">
+      <p class="gm-related-link"><a class="gm-link" href="https://mp.weixin.qq.com/s/Ou9ERFypmW8UrdP1PduITg" target="_blank" rel="noopener noreferrer">相关链接</a></p>
+      <figure class="masonry-hero"><img src="img/gongmeng/1.0.jpg" alt="共梦AI 作品 01" loading="lazy"><figcaption>01 · 活动开幕式 <span>Opening Ceremony</span></figcaption></figure>
+      <div class="masonry">
+        <div class="masonry-col">
+          <figure><img src="img/gongmeng/2.0.jpg" alt="共梦AI 作品 02" loading="lazy"><figcaption>02 · 概念发散 <span>Concept Ideation</span></figcaption></figure>
+          <figure><img src="img/gongmeng/4.0.jpg" alt="共梦AI 作品 04" loading="lazy"><figcaption>04 · 团队合照 <span>Team Photo</span></figcaption></figure>
+          <figure><img src="img/gongmeng/6.0.jpg" alt="共梦AI 作品 06" loading="lazy"><figcaption>06 · 设计原型介绍 <span>Prototype Presentation</span></figcaption></figure>
+          <figure><img src="img/gongmeng/8.0.jpg" alt="共梦AI 作品 08" loading="lazy"><figcaption>08 · 学习与调试 <span>Learning &amp; Debugging</span></figcaption></figure>
+        </div>
+        <div class="masonry-col">
+          <figure><img src="img/gongmeng/3.0.jpg" alt="共梦AI 作品 03" loading="lazy"><figcaption>03 · 材料选择 <span>Material Selection</span></figcaption></figure>
+          <figure><img src="img/gongmeng/5.0.jpg" alt="共梦AI 作品 05" loading="lazy"><figcaption>05 · 设计原型 <span>Design Prototype</span></figcaption></figure>
+          <figure><img src="img/gongmeng/7.0.jpg" alt="共梦AI 作品 07" loading="lazy"><figcaption>07 · 学习与调试 <span>Learning &amp; Debugging</span></figcaption></figure>
+          <figure><img src="img/gongmeng/9.0.jpg" alt="共梦AI 作品 09" loading="lazy"><figcaption>09 · 学习与调试 <span>Learning &amp; Debugging</span></figcaption></figure>
+        </div>
+      </div>
+      <div class="gm-feature-text">
+        <strong>Care · 关怀 — Dear Me</strong>
+        <div class="members">组员：侯嘉璐、零越群、张拓、刘子菲</div>
+        <p>《Dear Me》是一段由AI协助展开的自我对话体验。参与者通过与“过去的自己”和“未来的自己”交流，重新面对记忆、期待与不确定性，感受关怀如何发生在不同阶段的自我之间。</p>
+        <p class="english">“Dear Me” is a self-dialogue experience developed with the assistance of AI. By communicating with their past and future selves, participants revisit memories, expectations, and uncertainty, experiencing how care can emerge between different stages of the self.</p>
+      </div>
+      <div class="masonry">
+        <div class="masonry-col">
+          <figure><img src="img/gongmeng-10.jpg" alt="共梦AI 作品 10" loading="lazy"><figcaption>10 · 用户正在体验 <span>User Experience</span></figcaption></figure>
+          <figure><img src="img/gongmeng-11.jpg" alt="共梦AI 作品 11" loading="lazy"><figcaption>11 · 作品介绍 <span>Project Introduction</span></figcaption></figure>
+        </div>
+        <div class="masonry-col">
+          <figure><img src="img/gongmeng-12.jpg" alt="共梦AI 作品 12" loading="lazy"><figcaption>12 · 作品展示 <span>Project Showcase</span></figcaption></figure>
+          <figure><img src="img/gongmeng-13.jpg" alt="共梦AI 作品 13" loading="lazy"><figcaption>13 · 团队合照 <span>Team Photo</span></figcaption></figure>
+          <figure><img src="img/gongmeng-14.jpg" alt="共梦AI 作品 14" loading="lazy"><figcaption>14 · 活动合照 <span>Event Photo</span></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="js/effects.js"></script>
+<script src="js/lightbox.js"></script>
+</body>
+</html>
+
